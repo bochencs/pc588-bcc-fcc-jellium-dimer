@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 7.916825162699421e-05, "objective": 7.916825162699421e-05, "improves_record": true, "message": "Certified uniform lower bound on r_s*(E_FCC - E_BCC) for the fixed trial family"}
